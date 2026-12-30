@@ -2,7 +2,7 @@ module github.com/gleberphant/go-cli-detecta-prompt
 
 go 1.27.5
 
-require github.com/gleberphant/go-pkg-texto-oculto-pdf v0.1.2
+require github.com/gleberphant/go-pkg-texto-oculto-pdf v0.2.0
 
 require (
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect

@@ -1,7 +1,7 @@
 github.com/clipperhouse/uax29/v2 v2.7.0 h1:+gs4oBZ2gPfVrKPthwbMzWZDaAFPGYK72F0NJv2v7Vk=
 github.com/clipperhouse/uax29/v2 v2.7.0/go.mod h1:EFJ2TJMRUaplDxHKj1qAEhCtQPW2tJSwu5BF98AuoVM=
-github.com/gleberphant/go-pkg-texto-oculto-pdf v0.1.2 h1:d/VVimrtb2vigwHHfE/NPRSlKkAo3lju8zUv8+zRI6M=
-github.com/gleberphant/go-pkg-texto-oculto-pdf v0.1.2/go.mod h1:s/n8R40ildyQCW5SFDvh/H0p3NyJZnC4BY9ECAThFsU=
+github.com/gleberphant/go-pkg-texto-oculto-pdf v0.2.0 h1:ikzxn6BBwjIZj0DhvVzI3Kps9S8L2RNuWDPWOjIqzew=
+github.com/gleberphant/go-pkg-texto-oculto-pdf v0.2.0/go.mod h1:s/n8R40ildyQCW5SFDvh/H0p3NyJZnC4BY9ECAThFsU=
 github.com/google/jsonschema-go v0.4.3 h1:/DBOLZTfDow7pe2GmaJNhltueGTtDKICi8V8p+DQPd0=
 github.com/google/jsonschema-go v0.4.3/go.mod h1:r5quNTdLOYEz95Ru18zA0ydNbBuYoo9tgaYcxEYhJVE=
 github.com/hhrutter/tiff v1.0.8 h1:uJIg9m6cfam+GqsZrtrmHNvnjchnsENtyEjOfSvOb+8=

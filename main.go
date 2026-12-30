@@ -25,19 +25,17 @@ func main() {
 	// pegar primeiro argumentto
 
 	//chamar funcao de analise com o caminho
+	caminho := argumentos[0]
 
-	fmt.Printf("%s\n", argumentos[0])
+	fmt.Printf("Analisando arquivo: %s\n", caminho)
 
 	cfg := textooculto.ParametrosPadrao()
 	cfg.Debug = false
-	cfg.GerarLog = true
 
-	_, err := textooculto.BuscarTextoOcultoPDF(argumentos[0], cfg)
+	alertas, err := textooculto.BuscarTextoOcultoPDF(caminho, cfg)
 	if err != nil {
 		log.Fatalf("erro ao analisar PDF: %v", err)
 	}
 
-	// debug=false exibe todos os alertas; debug=true filtra apenas tags [PI-XX]
-	//textooculto.ImprimirAlertasTerminal(alertas, nil)
-
+	GerarRelatorioAlertas(alertas, caminho)
 }
