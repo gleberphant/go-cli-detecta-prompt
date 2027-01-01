@@ -35,7 +35,7 @@ func main() {
 
 	resultados, err := textooculto.BuscarTextoOcultoPDF(caminho, cfg)
 	if err != nil {
-		log.Fatalf("erro ao analisar PDF: %v", err)
+		log.Fatalf(" [BuscarTextoOcultoPDF] Erro na análise do arquivo: %v", err)
 	}
 
 	log.Printf("Análise concluida, gerando relatório. \n")
