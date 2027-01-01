@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"log"
 
+	"github.com/gleberphant/go-cli-detecta-prompt/internal/alertas"
 	"github.com/gleberphant/go-pkg-texto-oculto-pdf/textooculto"
 )
 
@@ -27,15 +28,19 @@ func main() {
 	//chamar funcao de analise com o caminho
 	caminho := argumentos[0]
 
-	fmt.Printf("Analisando arquivo: %s\n", caminho)
+	log.Printf("Analisando arquivo: %s\n", caminho)
 
 	cfg := textooculto.ParametrosPadrao()
 	cfg.Debug = false
 
-	alertas, err := textooculto.BuscarTextoOcultoPDF(caminho, cfg)
+	resultados, err := textooculto.BuscarTextoOcultoPDF(caminho, cfg)
 	if err != nil {
 		log.Fatalf("erro ao analisar PDF: %v", err)
 	}
 
-	GerarRelatorioAlertas(alertas, caminho)
+	log.Printf("Análise concluida, gerando relatório. \n")
+
+	alertas.GerarRelatorioAlertas(resultados, caminho)
+
+	log.Printf("Relatório gerado. \n")
 }

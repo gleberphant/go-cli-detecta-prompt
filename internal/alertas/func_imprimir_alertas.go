@@ -5,7 +5,7 @@ Descrição do pacote: Biblioteca para detecção de texto oculto, disfarçado o
 Descrição do arquivo: Funções para exportação de alertas em JSON (GerarRelatorioAlertas) e exibição formatada no terminal.
 */
 
-package main
+package alertas
 
 import (
 	"fmt"
